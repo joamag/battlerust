@@ -13,11 +13,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-*
+* Locked Rust, Web frontend and CI tool dependency versions for reproducible builds
 
 ### Fixed
 
-*
+* Web frontend builds, which failed after a new release of a bundler dependency
 
 ## [0.3.0] - 2022-12-09
 

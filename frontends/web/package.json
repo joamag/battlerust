@@ -42,8 +42,5 @@
         "process": {
             "global": "process"
         }
-    },
-    "overrides": {
-        "@lezer/lr": "1.4.13"
     }
 }
