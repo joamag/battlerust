@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 * Locked Rust, Web frontend and CI tool dependency versions for reproducible builds
+* Line endings of the files normalized to LF
 
 ### Fixed
 
